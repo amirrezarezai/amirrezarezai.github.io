@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/1civgrmdxzvj6.css","style"]
+:HL["/_next/static/media/VazirmatnVariable-s.p.3knf6dhh8xxk6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"fa","s":[]},"h":112,"c":"$Q2"}]]
+0:{"b":"puJLxGkkFa0pl5mm0up-P","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
