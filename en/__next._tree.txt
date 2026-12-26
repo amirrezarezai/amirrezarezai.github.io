@@ -2,4 +2,4 @@
 :HL["/_next/static/media/VazirmatnVariable-s.p.3knf6dhh8xxk6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":112,"c":"$Q2"}]]
-0:{"b":"puJLxGkkFa0pl5mm0up-P","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Oq-VGoe7-wI0G79C8ZEDB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
